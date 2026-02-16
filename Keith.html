@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login & Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginPage">
+    <div class="login-box">
+        <h2>Student Login</h2>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+        <p id="error"></p>
+    </div>
+</div>
+
+<div id="portfolioPage">
+    <div class="container">
+        <div class="sidebar">
+            <img src="profile.jpg" class="profile-pic">
+            <h2>Keithjayzer Andres</h2>
+            <p class="role">IT Student</p>
+            <button onclick="showContent('about')">About</button>
+            <button onclick="showContent('skills')">Skills</button>
+            <button onclick="showContent('projects')">Projects</button>
+            <button onclick="showContent('education')">Education</button>
+            <button onclick="showContent('contact')">Contact</button>
+        </div>
+        <div class="content">
+
+            <div id="welcome" class="section active">
+                <h1>Welcome</h1>
+            </div>
+            <div id="about" class="section">
+                <h1>About Me</h1>
+                <p> <hr> <br>
+                    Im keithjayzer Andres from San Manuel, Pangasinan. I grew up in a simple community
+                    where I learned the importance of hard work, patience, and perserverance. Life din't
+                    always go as planed, but every challenge tought me valuable lesson that helped shape 
+                    who I am today.
+                </p>
+            </div>
+
+            <div id="skills" class="section">
+                <h1>Skills</h1> <hr> <br>
+                <ul>
+                    <li><h2>Responsible & Diciplined</h2></li> <br>
+                    <li><h2>Willing to learned</h2></li> <br>
+                    <li><h2>Good Communication Skills</h2></li> <br>
+                    <li><h2>Basic Html,Css</h2></li> <br>
+                    <li><h2>Study Skills</h2></li> <br>
+                </ul>
+            </div>
+
+            <div id="projects" class="section">
+                <h1>Projects</h1> <hr> <br>
+                <ol>Student Profile Website</ol>
+                <ol>Created a student profile website using HTML, CSS, and JavaScript.</ol>
+                
+            </div>
+
+            <div id="education" class="section">
+                <h1>Education Backgroud</h1> <hr> <br>
+                <h2>Lyceum Northern Luzon </h2> 
+                <h3> Bachelor of Science in Information Technology <p> 2025 - 2026</p></h3> <hr> <br>
+                <h2>Mataas Na Paaralang Juan C. Laya</h2> 
+                <h3> Senior High School <p> 2024 - 2025</p></h3> <hr> <br>
+                <h2>Junior High School </h2> 
+                <h3> St. Mary's Dominican School <p> 2022 - 2023</p> </h3> <hr> <br>
+                <h2>Elementary School</h2>
+                <h3>Juan C. Laya Elementary School Sped Center <p>2018 - 2019</p></h3> 
+
+
+            </div>
+
+            <div id="contact" class="section">
+                <h1>Contact</h1>
+                <p>Email: <a href="mailto:keithjayzerandres08@gmail.com">keithjayzerandres08@gmail.com</a></p>
+                    <a href="https://facebook.com/Keithjayzer  target="_blank">
+                        Facebook: facebook.com/Keithjayzer Andres
+                    </a>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

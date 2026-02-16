@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: rgb(25, 54, 117);
+    height: 100vh;
+}
+
+#loginPage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    background: rgb(41, 82, 180);
+    padding: 35px;
+    width: 450px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    background: #667eea;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+
+#error {
+    color: red;
+    margin-top: 10px;
+}
+
+#portfolioPage {
+    display: none;
+}
+
+.container {
+    display: flex;
+    height: 90vh;
+    width: 90%;
+    margin: 5vh auto;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.sidebar {
+    width: 260px;
+    background: rgba(0,0,0,0.35);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.profile-pic {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 3px solid #4da3ff;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.role {
+    color: #fbf7f7;
+    margin-bottom: 25px;
+}
+
+.sidebar button {
+    width: 100%;
+    padding: 12px;
+    margin: 6px 0;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    cursor: pointer;
+}
+
+.sidebar button:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+
+/* CONTENT */
+.content {
+    flex: 1;
+    background: rgba(255,255,255,0.12);
+    padding: 40px;
+    color: white;
+}
+
+/* SECTIONS */
+.section {
+    display: none;
+}
+
+.section.active {
+    display: block;
+}
+
+.section p, .section li {
+    color: #ddd;
+}
+
+a {
+    color: #4da3ff;
+    text-decoration: none;
+} 

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login & Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginPage">
+    <div class="login-box">
+        <h2>Student Login</h2>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+        <p id="error"></p>
+    </div>
+</div>
+
+<div id="portfolioPage">
+    <div class="container">
+        <div class="sidebar">
+            <img src="profile.jpg" class="profile-pic">
+            <h2>John Michael Santos</h2>
+            <p class="role">IT Student</p>
+            <button onclick="showContent('about')">About</button>
+            <button onclick="showContent('skills')">Skills</button>
+            <button onclick="showContent('projects')">Projects</button>
+            <button onclick="showContent('education')">Education</button>
+            <button onclick="showContent('contact')">Contact</button>
+        </div>
+        <div class="content">
+
+            <div id="welcome" class="section active">
+                <h1>Welcome</h1>
+            </div>
+
+            <div id="about" class="section">
+                <h1>About Me</h1>
+                <p>
+                    Im John Michael Santos from Urdaneta City.
+                    I am passionate about technology and programming.
+                    I aim to become a professional web developer in the future.
+                </p>
+            </div>
+
+            <div id="skills" class="section">
+                <h1>Skills</h1>
+                <ul>
+                    <li><h2>Creative Thinker</h2></li>
+                    <li><h2>Good Communication</h2></li>
+                    <li><h2>Basic JavaScript</h2></li>
+                    <li><h2>HTML & CSS</h2></li>
+                    <li><h2>Time Management</h2></li>
+                </ul>
+            </div>
+
+            <div id="projects" class="section">
+                <h1>Projects</h1>
+                <ol>Student Profile Website</ol>
+                <ol>To-do List App</ol>
+            </div>
+
+            <div id="education" class="section">
+                <h1>Education Background</h1>
+                <h2>Lyceum Northern Luzon</h2>
+                <h3>Bachelor of Science in Information Technology</h3>
+                <h2>Senior High School</h2>
+                <h3>Urdaneta National High School</h3>
+            </div>
+
+            <div id="contact" class="section">
+                <h1>Contact</h1>
+                <p>Email: <a href="mailto:johnmichael@gmail.com">johnmichael@gmail.com</a></p>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
